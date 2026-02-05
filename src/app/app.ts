@@ -1,11 +1,11 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { LabelComponent } from './components/label/label';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [LabelComponent],
   templateUrl: './app.html',
-  styleUrl: './app.scss'
+  styleUrl: './app.scss',
 })
 export class App {
   protected readonly title = signal('angular-unit-tests');
