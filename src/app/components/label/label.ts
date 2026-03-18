@@ -1,4 +1,4 @@
-import { Component, input } from '@angular/core';
+import { Component, Input, input } from '@angular/core';
 
 @Component({
   selector: 'app-label',
@@ -8,5 +8,8 @@ import { Component, input } from '@angular/core';
   styleUrl: './label.scss',
 })
 export class LabelComponent {
+  /* @Input({ required: true })
+  text = 'text-example'; */
+
   text = input.required<string>();
 }
